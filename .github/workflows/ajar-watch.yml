@@ -29,4 +29,4 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: ajar-dev/ajar@ce68a16b9ffc91bcacda45b5d4f4f456763069a2   # full 40-character SHA, not a branch or tag
+      - uses: ajar-dev/ajar@2973ade61f97d80417bc4847dcc81d750a354c6b   # full 40-character SHA, not a branch or tag
